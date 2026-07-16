@@ -1,0 +1,6 @@
+﻿chart_id,file_name,business_question,chart_type,key_finding,limitation
+01,01_category_bar.png,不同登录设备类型的用户流失率差异是多少？,bar,移动端登录用户流失率整体高于电脑端登录用户,仅显示相关性，无法确认设备为流失根本原因
+02,02_behavior_scatter.png,订单数量和返现金额之间存在什么关系，流失用户分布有何特点？,scatter,低订单、低返现区域流失用户占比更高,仅体现分布模式，不代表直接因果关系
+03,03_ordered_line.png,不同用户生命周期阶段(TenureGroup)的整体流失率变化趋势是怎样的？,line,新用户周期流失率最高，随生命周期延长流失率逐步下降,横截面阶段对比，非真实单用户连续时序追踪
+04,04_composition_chart.png,主流订单品类的整体用户构成占比是多少？,bar,笔记本配件品类为平台核心用户品类，占比最高,仅为存量用户结构，不等于营收结构
+05,day06_visualization_summary.png,整体概览,dashboard,新用户、低复购用户是流失干预重点群体,整体概览图表，细节参考4张独立图表
